@@ -1,0 +1,11 @@
+$user->nombre = 'Super';
+$user->apellido_paterno = 'Admin';
+$user->apellido_materno = 'Sistema';
+$user->email = 'superadmin@oficios.com';
+$user->password = Hash::make('SuperAdmin123!'); // Cambia esta contraseña
+$user->telefono = '70000000';
+$user->carnet_identidad = '0000000';
+$user->ciudad = 'La Paz';
+$user->activo = true;
+$user->email_verified_at = now();
+$user->save();
